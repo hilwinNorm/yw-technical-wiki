@@ -1,0 +1,8 @@
+main {
+    display: grid;
+    justify-items: center;
+}
+
+.ctrpf-img {
+    box-shadow: -1px 0px 13px 5px rgba(0, 0, 0, 0.4);
+}

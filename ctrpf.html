@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CTRPF Guides</title>
+    <link rel="stylesheet" href="content/css/styles.css">
+    <link rel="stylesheet" href="content/css/ctrpf.css">
+    <script defer src="content/js/main.js"></script>
+</head>
+<body>
+    <nav id="nav-tab" aria-label="Main navigation"></nav>
+
+    <main>
+        <h1>Modifying Yo-kai Data</h1>
+        <img class="ctrpf-img" src="./content/img/ctrpf-example.png">
+        <p>
+        Due to how computers store data, the data is stored from right to left. 
+        The bytes (this is how we call <span class="hex">00/FF</span> those 2 numbers in a row. 
+        They hold hexadecimal data as you can see) that have <span class="red">red underline</span> hold IV values, 
+        first <span class="red">red</span> byte stores HP, and last one stores SPD correspondingly, 
+        so in other words, these are stored via this list <span class="hex">HP, STR, SPR, DEF, SPD</span>.
+        </p>
+        <p>
+        The <span class="blue">blue</span> bytes store EV values via same list. 
+        </p>
+        <p>
+        Same goes for <span class="green">green</span> bytes that store Gym values 
+        (yes, gym actually has a value to boost your HP, even though you can't legally do it in the game).
+        </p>
+        <p>
+        The <span class="purple">purple</span> byte holds data on level, and you can actually make your yo-kai level go up to 255.
+        </p>
+        <p>
+        The <span class="yellow">yellow</span> bytes store data on yo-kai's move levels (physical attack, technique, soultimate).
+        </p>
+    </main>
+</body>
+</html>

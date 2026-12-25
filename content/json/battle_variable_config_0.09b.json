@@ -1,0 +1,808 @@
+{
+    "VALUE_INFO": {
+        "0x237295CF": {
+            "VariableID": "0x237295CF",
+            "Value": 0.0
+        },
+        "0x11F3CA19": {
+            "VariableID": "0x11F3CA19",
+            "Value": 30.0
+        },
+        "0xBA7BC475": {
+            "VariableID": "0xBA7BC475",
+            "Value": 50.0
+        },
+        "0x88FA9BA3": {
+            "VariableID": "0x88FA9BA3",
+            "Value": 50.0
+        },
+        "0xCD7CF4E3": {
+            "VariableID": "0xCD7CF4E3",
+            "Value": 80.0
+        },
+        "0xFFFDAB35": {
+            "VariableID": "0xFFFDAB35",
+            "Value": 20.0
+        },
+        "0x53186140": {
+            "VariableID": "0x53186140",
+            "Value": 100.0
+        },
+        "0x61993E96": {
+            "VariableID": "0x61993E96",
+            "Value": 10.0
+        },
+        "0x7113CE94": {
+            "VariableID": "0x7113CE94",
+            "Value": 98.0
+        },
+        "0x01CC86DE": {
+            "VariableID": "0x01CC86DE",
+            "Value": 5.0
+        },
+        "0x0DA2CCCB": {
+            "VariableID": "0x0DA2CCCB",
+            "Value": 75.0
+        },
+        "0x31AFF392": {
+            "VariableID": "0x31AFF392",
+            "Value": 98.0
+        },
+        "0x009207AE": {
+            "VariableID": "0x009207AE",
+            "Value": 0.2
+        },
+        "0xECF74EB3": {
+            "VariableID": "0xECF74EB3",
+            "Value": 1.0
+        },
+        "0xA3E5E31F": {
+            "VariableID": "0xA3E5E31F",
+            "Value": 1.25
+        },
+        "0xC20262BF": {
+            "VariableID": "0xC20262BF",
+            "Value": 1.0
+        },
+        "0x390FC314": {
+            "VariableID": "0x390FC314",
+            "Value": 0.75
+        },
+        "0x32F9754D": {
+            "VariableID": "0x32F9754D",
+            "Value": 1.25
+        },
+        "0x53E3FA04": {
+            "VariableID": "0x53E3FA04",
+            "Value": 1.0
+        },
+        "0x652D4888": {
+            "VariableID": "0x652D4888",
+            "Value": 0.75
+        },
+        "0xD24246F9": {
+            "VariableID": "0xD24246F9",
+            "Value": 64.0
+        },
+        "0xD29257B0": {
+            "VariableID": "0xD29257B0",
+            "Value": 6.5
+        },
+        "0x22738981": {
+            "VariableID": "0x22738981",
+            "Value": 5.0
+        },
+        "0x3E85273A": {
+            "VariableID": "0x3E85273A",
+            "Value": 4.0
+        },
+        "0x6837764D": {
+            "VariableID": "0x6837764D",
+            "Value": 40.0
+        },
+        "0x47DE70C4": {
+            "VariableID": "0x47DE70C4",
+            "Value": 25.0
+        },
+        "0x1A068BE3": {
+            "VariableID": "0x1A068BE3",
+            "Value": 10.0
+        },
+        "0xB0587D6A": {
+            "VariableID": "0xB0587D6A",
+            "Value": 7.0
+        },
+        "0x0B47F739": {
+            "VariableID": "0x0B47F739",
+            "Value": 8.0
+        },
+        "0x924EA683": {
+            "VariableID": "0x924EA683",
+            "Value": 12.0
+        },
+        "0xE5499615": {
+            "VariableID": "0xE5499615",
+            "Value": 18.0
+        },
+        "0x7B2D03B6": {
+            "VariableID": "0x7B2D03B6",
+            "Value": 35.0
+        },
+        "0x0C2A3320": {
+            "VariableID": "0x0C2A3320",
+            "Value": 45.0
+        },
+        "0x1F20C82A": {
+            "VariableID": "0x1F20C82A",
+            "Value": 6.0
+        },
+        "0x06489F5D": {
+            "VariableID": "0x06489F5D",
+            "Value": 20.0
+        },
+        "0x23A68A7D": {
+            "VariableID": "0x23A68A7D",
+            "Value": 25.0
+        },
+        "0x54A1BAEB": {
+            "VariableID": "0x54A1BAEB",
+            "Value": 20.0
+        },
+        "0xCAC52F48": {
+            "VariableID": "0xCAC52F48",
+            "Value": 15.0
+        },
+        "0xBDC21FDE": {
+            "VariableID": "0xBDC21FDE",
+            "Value": 10.0
+        },
+        "0x24CB4E64": {
+            "VariableID": "0x24CB4E64",
+            "Value": 5.0
+        },
+        "0x53CC7EF2": {
+            "VariableID": "0x53CC7EF2",
+            "Value": 0.0
+        },
+        "0x36D843E8": {
+            "VariableID": "0x36D843E8",
+            "Value": 80.0
+        },
+        "0x41DF737E": {
+            "VariableID": "0x41DF737E",
+            "Value": 64.0
+        },
+        "0xDFBBE6DD": {
+            "VariableID": "0xDFBBE6DD",
+            "Value": 48.0
+        },
+        "0xA8BCD64B": {
+            "VariableID": "0xA8BCD64B",
+            "Value": 32.0
+        },
+        "0x31B587F1": {
+            "VariableID": "0x31B587F1",
+            "Value": 16.0
+        },
+        "0x46B2B767": {
+            "VariableID": "0x46B2B767",
+            "Value": 0.0
+        },
+        "0x90D97406": {
+            "VariableID": "0x90D97406",
+            "Value": 65.0
+        },
+        "0xE7DE4490": {
+            "VariableID": "0xE7DE4490",
+            "Value": 52.0
+        },
+        "0x79BAD133": {
+            "VariableID": "0x79BAD133",
+            "Value": 39.0
+        },
+        "0x0EBDE1A5": {
+            "VariableID": "0x0EBDE1A5",
+            "Value": 26.0
+        },
+        "0x97B4B01F": {
+            "VariableID": "0x97B4B01F",
+            "Value": 13.0
+        },
+        "0xE0B38089": {
+            "VariableID": "0xE0B38089",
+            "Value": 0.0
+        },
+        "0xC5366200": {
+            "VariableID": "0xC5366200",
+            "Value": 1.0
+        },
+        "0x118D465C": {
+            "VariableID": "0x118D465C",
+            "Value": 0.5
+        },
+        "0x89FB6419": {
+            "VariableID": "0x89FB6419",
+            "Value": 10.0
+        },
+        "0x24F02761": {
+            "VariableID": "0x24F02761",
+            "Value": 50.0
+        },
+        "0x53F717F7": {
+            "VariableID": "0x53F717F7",
+            "Value": 40.0
+        },
+        "0xCD938254": {
+            "VariableID": "0xCD938254",
+            "Value": 30.0
+        },
+        "0xBA94B2C2": {
+            "VariableID": "0xBA94B2C2",
+            "Value": 20.0
+        },
+        "0x239DE378": {
+            "VariableID": "0x239DE378",
+            "Value": 10.0
+        },
+        "0x549AD3EE": {
+            "VariableID": "0x549AD3EE",
+            "Value": 0.0
+        },
+        "0x7EDFBC68": {
+            "VariableID": "0x7EDFBC68",
+            "Value": 200
+        },
+        "0xEE60A1F9": {
+            "VariableID": "0xEE60A1F9",
+            "Value": 180
+        },
+        "0x9967916F": {
+            "VariableID": "0x9967916F",
+            "Value": 160
+        },
+        "0x006EC0D5": {
+            "VariableID": "0x006EC0D5",
+            "Value": 150
+        },
+        "0x7769F043": {
+            "VariableID": "0x7769F043",
+            "Value": 140
+        },
+        "0xE90D65E0": {
+            "VariableID": "0xE90D65E0",
+            "Value": 130
+        },
+        "0x9E0A5576": {
+            "VariableID": "0x9E0A5576",
+            "Value": 120
+        },
+        "0x070304CC": {
+            "VariableID": "0x070304CC",
+            "Value": 110
+        },
+        "0xC69E02AD": {
+            "VariableID": "0xC69E02AD",
+            "Value": 100
+        },
+        "0x0AF10B59": {
+            "VariableID": "0x0AF10B59",
+            "Value": 85
+        },
+        "0x93F85AE3": {
+            "VariableID": "0x93F85AE3",
+            "Value": 70
+        },
+        "0xE4FF6A75": {
+            "VariableID": "0xE4FF6A75",
+            "Value": 55
+        },
+        "0x7A9BFFD6": {
+            "VariableID": "0x7A9BFFD6",
+            "Value": 40
+        },
+        "0x0D9CCF40": {
+            "VariableID": "0x0D9CCF40",
+            "Value": 30
+        },
+        "0x94959EFA": {
+            "VariableID": "0x94959EFA",
+            "Value": 20
+        },
+        "0xE392AE6C": {
+            "VariableID": "0xE392AE6C",
+            "Value": 15
+        },
+        "0x732DB3FD": {
+            "VariableID": "0x732DB3FD",
+            "Value": 10
+        },
+        "0x2FBE8295": {
+            "VariableID": "0x2FBE8295",
+            "Value": 25.0
+        },
+        "0x58B9B203": {
+            "VariableID": "0x58B9B203",
+            "Value": 20.0
+        },
+        "0xC6DD27A0": {
+            "VariableID": "0xC6DD27A0",
+            "Value": 15.0
+        },
+        "0xB1DA1736": {
+            "VariableID": "0xB1DA1736",
+            "Value": 10.0
+        },
+        "0x28D3468C": {
+            "VariableID": "0x28D3468C",
+            "Value": 5.0
+        },
+        "0x5FD4761A": {
+            "VariableID": "0x5FD4761A",
+            "Value": 0.0
+        },
+        "0xFFE7D897": {
+            "VariableID": "0xFFE7D897",
+            "Value": 4.0
+        },
+        "0xD854C36D": {
+            "VariableID": "0xD854C36D",
+            "Value": 1.5
+        },
+        "0x5CDBADBB": {
+            "VariableID": "0x5CDBADBB",
+            "Value": 1.0
+        },
+        "0x0EEE0DA5": {
+            "VariableID": "0x0EEE0DA5",
+            "Value": 0.4
+        },
+        "0x9BB37330": {
+            "VariableID": "0x9BB37330",
+            "Value": 1.0
+        },
+        "0xFB89C75D": {
+            "VariableID": "0xFB89C75D",
+            "Value": 1.0
+        },
+        "0xA8B59B41": {
+            "VariableID": "0xA8B59B41",
+            "Value": 1.0
+        },
+        "0xE0061A2B": {
+            "VariableID": "0xE0061A2B",
+            "Value": 0.5
+        },
+        "0xDD96B020": {
+            "VariableID": "0xDD96B020",
+            "Value": 1.5
+        },
+        "0xF34D1873": {
+            "VariableID": "0xF34D1873",
+            "Value": 3.0
+        },
+        "0xFD2B8954": {
+            "VariableID": "0xFD2B8954",
+            "Value": 19.0
+        },
+        "0x0B54C2A8": {
+            "VariableID": "0x0B54C2A8",
+            "Value": 19.0
+        },
+        "0xB8C4F059": {
+            "VariableID": "0xB8C4F059",
+            "Value": 19.0
+        },
+        "0x3207E0A1": {
+            "VariableID": "0x3207E0A1",
+            "Value": 19.0
+        },
+        "0x50E2BAC8": {
+            "VariableID": "0x50E2BAC8",
+            "Value": 19.0
+        },
+        "0xF8302A26": {
+            "VariableID": "0xF8302A26",
+            "Value": 0.0
+        },
+        "0xCFAA48DC": {
+            "VariableID": "0xCFAA48DC",
+            "Value": 1.0
+        },
+        "0x8841C9FC": {
+            "VariableID": "0x8841C9FC",
+            "Value": 1.0
+        },
+        "0xB25F83BA": {
+            "VariableID": "0xB25F83BA",
+            "Value": 1.0
+        },
+        "0xB56F3CE0": {
+            "VariableID": "0xB56F3CE0",
+            "Value": 1.0
+        },
+        "0xF870942D": {
+            "VariableID": "0xF870942D",
+            "Value": 0.0
+        },
+        "0xA00F182B": {
+            "VariableID": "0xA00F182B",
+            "Value": 14.0
+        },
+        "0xE6B67492": {
+            "VariableID": "0xE6B67492",
+            "Value": 7.0
+        },
+        "0x7FBF2528": {
+            "VariableID": "0x7FBF2528",
+            "Value": 10.0
+        },
+        "0x08B815BE": {
+            "VariableID": "0x08B815BE",
+            "Value": 15.0
+        },
+        "0x6C4112BF": {
+            "VariableID": "0x6C4112BF",
+            "Value": 5.0
+        },
+        "0x09F288E0": {
+            "VariableID": "0x09F288E0",
+            "Value": 6.0
+        },
+        "0x35FFB7B9": {
+            "VariableID": "0x35FFB7B9",
+            "Value": 8.0
+        },
+        "0x4E52F230": {
+            "VariableID": "0x4E52F230",
+            "Value": 8.0
+        },
+        "0x725FCD69": {
+            "VariableID": "0x725FCD69",
+            "Value": 10.0
+        },
+        "0x7332DB80": {
+            "VariableID": "0x7332DB80",
+            "Value": 10.0
+        },
+        "0x4F3FE4D9": {
+            "VariableID": "0x4F3FE4D9",
+            "Value": 12.0
+        },
+        "0x9986A8F4": {
+            "VariableID": "0x9986A8F4",
+            "Value": 26
+        },
+        "0xA58B97AD": {
+            "VariableID": "0xA58B97AD",
+            "Value": 32
+        },
+        "0xDE26D224": {
+            "VariableID": "0xDE26D224",
+            "Value": 36
+        },
+        "0xE22BED7D": {
+            "VariableID": "0xE22BED7D",
+            "Value": 42
+        },
+        "0xE346FB94": {
+            "VariableID": "0xE346FB94",
+            "Value": 46
+        },
+        "0xDF4BC4CD": {
+            "VariableID": "0xDF4BC4CD",
+            "Value": 52
+        },
+        "0xF5FA1707": {
+            "VariableID": "0xF5FA1707",
+            "Value": 18.0
+        },
+        "0x901639A1": {
+            "VariableID": "0x901639A1",
+            "Value": 8.0
+        },
+        "0x091F681B": {
+            "VariableID": "0x091F681B",
+            "Value": 11.0
+        },
+        "0x7E18588D": {
+            "VariableID": "0x7E18588D",
+            "Value": 15.0
+        },
+        "0x90473C02": {
+            "VariableID": "0x90473C02",
+            "Value": 7.0
+        },
+        "0x3D76C3B5": {
+            "VariableID": "0x3D76C3B5",
+            "Value": 3
+        },
+        "0x017BFCEC": {
+            "VariableID": "0x017BFCEC",
+            "Value": 4
+        },
+        "0x7AD6B965": {
+            "VariableID": "0x7AD6B965",
+            "Value": 4
+        },
+        "0x46DB863C": {
+            "VariableID": "0x46DB863C",
+            "Value": 4
+        },
+        "0x47B690D5": {
+            "VariableID": "0x47B690D5",
+            "Value": 4
+        },
+        "0x7BBBAF8C": {
+            "VariableID": "0x7BBBAF8C",
+            "Value": 5
+        },
+        "0xA226575F": {
+            "VariableID": "0xA226575F",
+            "Value": 3
+        },
+        "0x9E2B6806": {
+            "VariableID": "0x9E2B6806",
+            "Value": 4
+        },
+        "0xE5862D8F": {
+            "VariableID": "0xE5862D8F",
+            "Value": 5
+        },
+        "0xD98B12D6": {
+            "VariableID": "0xD98B12D6",
+            "Value": 6
+        },
+        "0xD8E6043F": {
+            "VariableID": "0xD8E6043F",
+            "Value": 7
+        },
+        "0xE4EB3B66": {
+            "VariableID": "0xE4EB3B66",
+            "Value": 8
+        },
+        "0x8393BB77": {
+            "VariableID": "0x8393BB77",
+            "Value": 5.0
+        },
+        "0xBF9E842E": {
+            "VariableID": "0xBF9E842E",
+            "Value": 8.0
+        },
+        "0x887355BE": {
+            "VariableID": "0x887355BE",
+            "Value": 3.0
+        },
+        "0x5843A609": {
+            "VariableID": "0x5843A609",
+            "Value": 16.0
+        },
+        "0xFA96CEBB": {
+            "VariableID": "0xFA96CEBB",
+            "Value": 32.0
+        },
+        "0xA0158744": {
+            "VariableID": "0xA0158744",
+            "Value": 32.0
+        },
+        "0x6B84E4A2": {
+            "VariableID": "0x6B84E4A2",
+            "Value": 16.0
+        },
+        "0x1CB165AC": {
+            "VariableID": "0x1CB165AC",
+            "Value": 3
+        },
+        "0x20BC5AF5": {
+            "VariableID": "0x20BC5AF5",
+            "Value": 3
+        },
+        "0xB600F844": {
+            "VariableID": "0xB600F844",
+            "Value": 3
+        },
+        "0x8A0DC71D": {
+            "VariableID": "0x8A0DC71D",
+            "Value": 4
+        },
+        "0x6E58CF33": {
+            "VariableID": "0x6E58CF33",
+            "Value": 2.0
+        },
+        "0x8E656886": {
+            "VariableID": "0x8E656886",
+            "Value": 3.0
+        },
+        "0x1914C784": {
+            "VariableID": "0x1914C784",
+            "Value": 2.0
+        },
+        "0xB2902EA3": {
+            "VariableID": "0xB2902EA3",
+            "Value": 3.0
+        },
+        "0xD09034FA": {
+            "VariableID": "0xD09034FA",
+            "Value": 10.0
+        },
+        "0xDBAB8018": {
+            "VariableID": "0xDBAB8018",
+            "Value": 1.0
+        },
+        "0x5F95ED2E": {
+            "VariableID": "0x5F95ED2E",
+            "Value": 0.6
+        },
+        "0x353F2F5D": {
+            "VariableID": "0x353F2F5D",
+            "Value": 15.0
+        },
+        "0x3A78725E": {
+            "VariableID": "0x3A78725E",
+            "Value": 40.0
+        },
+        "0xA37123E4": {
+            "VariableID": "0xA37123E4",
+            "Value": 120.0
+        },
+        "0xBD60A2C0": {
+            "VariableID": "0xBD60A2C0",
+            "Value": 20.0
+        },
+        "0x2469F37A": {
+            "VariableID": "0x2469F37A",
+            "Value": 90.0
+        },
+        "0xEDF91C92": {
+            "VariableID": "0xEDF91C92",
+            "Value": 1.2
+        },
+        "0x2B6ED7FB": {
+            "VariableID": "0x2B6ED7FB",
+            "Value": 1.5
+        },
+        "0x6D0606FE": {
+            "VariableID": "0x6D0606FE",
+            "Value": 1.5
+        },
+        "0xFD0E7D7D": {
+            "VariableID": "0xFD0E7D7D",
+            "Value": 2
+        },
+        "0x66A3ECFB": {
+            "VariableID": "0x66A3ECFB",
+            "Value": 5
+        },
+        "0x26F35D75": {
+            "VariableID": "0x26F35D75",
+            "Value": 0
+        },
+        "0x51F46DE3": {
+            "VariableID": "0x51F46DE3",
+            "Value": 2
+        },
+        "0xC8FD3C59": {
+            "VariableID": "0xC8FD3C59",
+            "Value": 4
+        },
+        "0xBFFA0CCF": {
+            "VariableID": "0xBFFA0CCF",
+            "Value": 6
+        },
+        "0x219E996C": {
+            "VariableID": "0x219E996C",
+            "Value": 8
+        },
+        "0x5699A9FA": {
+            "VariableID": "0x5699A9FA",
+            "Value": 10
+        },
+        "0xCF90F840": {
+            "VariableID": "0xCF90F840",
+            "Value": 80
+        },
+        "0xF937B488": {
+            "VariableID": "0xF937B488",
+            "Value": 30
+        },
+        "0x7374C869": {
+            "VariableID": "0x7374C869",
+            "Value": 1
+        },
+        "0x4F79F730": {
+            "VariableID": "0x4F79F730",
+            "Value": 4
+        },
+        "0x893F2F52": {
+            "VariableID": "0x893F2F52",
+            "Value": 14
+        },
+        "0x8833B5E6": {
+            "VariableID": "0x8833B5E6",
+            "Value": 16
+        },
+        "0x3A6D1B76": {
+            "VariableID": "0x3A6D1B76",
+            "Value": 9
+        },
+        "0x399EFB39": {
+            "VariableID": "0x399EFB39",
+            "Value": 12
+        },
+        "0x439061A5": {
+            "VariableID": "0x439061A5",
+            "Value": 20
+        },
+        "0xD9116543": {
+            "VariableID": "0xD9116543",
+            "Value": 20
+        },
+        "0x85152887": {
+            "VariableID": "0x85152887",
+            "Value": 15
+        },
+        "0x0B22962B": {
+            "VariableID": "0x0B22962B",
+            "Value": 15
+        },
+        "0x1DCC0B49": {
+            "VariableID": "0x1DCC0B49",
+            "Value": 5
+        },
+        "0xA05E2D1F": {
+            "VariableID": "0xA05E2D1F",
+            "Value": 6
+        },
+        "0x418C332F": {
+            "VariableID": "0x418C332F",
+            "Value": 12
+        },
+        "0x7D810C76": {
+            "VariableID": "0x7D810C76",
+            "Value": 14
+        },
+        "0x7937DE2A": {
+            "VariableID": "0x7937DE2A",
+            "Value": 1
+        },
+        "0x22D5CBD4": {
+            "VariableID": "0x22D5CBD4",
+            "Value": 50
+        },
+        "0xC77018DA": {
+            "VariableID": "0xC77018DA",
+            "Value": 100
+        },
+        "0xDB4B1B72": {
+            "VariableID": "0xDB4B1B72",
+            "Value": 50
+        },
+        "0xCC6DD668": {
+            "VariableID": "0xCC6DD668",
+            "Value": 30
+        },
+        "0xE59794B4": {
+            "VariableID": "0xE59794B4",
+            "Value": 8
+        },
+        "0x121CD117": {
+            "VariableID": "0x121CD117",
+            "Value": 200
+        },
+        "0x3D305463": {
+            "VariableID": "0x3D305463",
+            "Value": 2
+        },
+        "0x946AB4D3": {
+            "VariableID": "0x946AB4D3",
+            "Value": 20
+        },
+        "0x8342259F": {
+            "VariableID": "0x8342259F",
+            "Value": 25
+        },
+        "0x9EEFEE6A": {
+            "VariableID": "0x9EEFEE6A",
+            "Value": 3
+        }
+    }
+}

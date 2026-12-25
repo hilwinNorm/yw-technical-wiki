@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yo-Kai Watch Bustups</title>
+    <link rel="stylesheet" href="content/css/styles.css">
+    <link rel="stylesheet" href="content/css/bustup.css">
+    <script defer src="content/js/module/filter.js"></script>
+    <script defer src="content/js/database/chara-base-db.js"></script>
+    <script defer src="content/js/database/chara-yokai-base-db.js"></script>
+    <script defer src="content/js/main.js"></script>
+    <script defer src="content/js/bustup.js"></script>
+</head>
+<body>
+    <nav id="nav-tab" aria-label="Main navigation"></nav>
+
+    <main>
+        <div class="search-tools">
+            <label for="searchBar">Search bustups</label>
+            <input id="searchBar" type="search" placeholder="Search by ID, value, or keyword..." autocomplete="off">
+            <p id="searchResultCount" aria-live="polite"></p>
+        </div>
+
+        <h2>Search filters:</h2>
+        <div class="filter-tools">
+        </div>
+
+        <div id="galleryContainer" aria-live="polite"></div>
+    </main>
+</body>
+</html>

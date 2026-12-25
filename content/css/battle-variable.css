@@ -1,0 +1,68 @@
+/* Battle variables page */
+#battleVariablesContainer {
+    width: 100%;
+    overflow-x: auto;
+    border-top: 1px solid #dedfe6;
+    background: #ffffff;
+}
+
+.battle-variable-header,
+.battle-variable-card {
+    display: grid;
+    grid-template-columns: minmax(70px, 0.12fr) minmax(155px, 0.26fr) minmax(90px, 0.13fr) minmax(300px, 1fr);
+    align-items: center;
+    column-gap: 22px;
+    min-width: 760px;
+    padding: 13px 16px;
+}
+
+.battle-variable-header {
+    min-height: 52px;
+    border-bottom: 1px solid #d8d9df;
+    color: #262833;
+    font-size: 0.98rem;
+    font-weight: 700;
+}
+
+.battle-variable-card {
+    min-height: 58px;
+    border-bottom: 1px solid #dedfe6;
+    background: #ffffff;
+}
+
+.battle-variable-card:last-child { border-bottom: 0; }
+
+.variable-field {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+}
+
+.variable-index,
+.variable-value,
+.variable-id code {
+    display: inline-block;
+    max-width: 100%;
+    padding: 3px 7px;
+    border-radius: 5px;
+    background: #f0f1f5;
+    color: #252733;
+    font-size: 0.96rem;
+}
+
+.variable-id code {
+    font-family: Consolas, Monaco, monospace;
+    overflow-wrap: anywhere;
+}
+
+.variable-explanation {
+    min-width: 0;
+}
+
+.variable-explanation p {
+    margin: 0;
+    color: #3c3e48;
+    font-size: 0.94rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}

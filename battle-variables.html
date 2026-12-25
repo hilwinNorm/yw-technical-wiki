@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yo-Kai Watch Battle Variables</title>
+    <link rel="stylesheet" href="content/css/styles.css">
+    <link rel="stylesheet" href="content/css/battle-variable.css">
+    <script defer src="content/js/module/filter.js"></script>
+    <script defer src="content/js/database/battle-variable-db.js"></script>
+    <script defer src="content/js/database/battle-variable-desc-db.js"></script>
+    <script defer src="content/js/main.js"></script>
+    <script defer src="content/js/battle-variables.js"></script>
+</head>
+<body>
+    <nav id="nav-tab" aria-label="Main navigation"></nav>
+
+    <main>
+        <p class="page-intro">Variables wihtout confirmed use are marked as not identified yet.</p>
+
+        <div class="search-tools">
+            <label for="searchBar">Search variables</label>
+            <input id="searchBar" type="search" placeholder="Search by ID, value, or keyword..." autocomplete="off">
+            <p id="searchResultCount" aria-live="polite"></p>
+        </div>
+		
+        <h2>Filter by explanation status:</h2>
+        <div class="filter-tools" aria-label="Filter by explanation status"></div>
+
+        <div id="battleVariablesContainer" aria-live="polite"></div>
+    </main>
+</body>
+</html>
