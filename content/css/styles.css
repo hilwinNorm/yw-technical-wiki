@@ -3,8 +3,15 @@
     font-family: Arial, Helvetica, sans-serif;
     color: #242424;
     background: #f4f4f9;
+    
+    --border-primary: 1px solid #e1e1e8;
 
-    --default-border-radius: 7px;
+    --border-radius-primary: 7px;
+
+    --color-primary: #242424;
+    --color-minor: #555;
+
+    --background-surface: #ffffff;
 
     --nav-bg: #0c1334;
     --nav-button-bg: #202c64;
@@ -14,24 +21,34 @@
 
     --cell-small: 50px;
     --cell-big: 200px; 
-    --cell-border: 1px solid #e1e1e8;
-    --cell-bg: #ffffff;
-	
-	--card-border: 1px solid #e1e1e8;
+}
+
+:root.dark-theme {
+    color-scheme: dark;
+    color: #e5f4fa;
+
+    --border-primary: 1px solid #535359;
+    
+    --color-primary: #e5f4fa;
+    --color-minor: #eaeaea;
+
+    --background-main: #303437;
+    --background-surface: #1c1c1c;
 }
 
 * { box-sizing: border-box; }
+
+html, body {
+    min-height: 100vh;
+    margin: 0;
+    background-color: var(--background-main);   
+}
 
 html { min-width: 320px; }
 /*
 	Main Content
 */
-body {
-    margin: 0;
-    padding: 0 0 36px;
-    font-family: sans-serif;
-    background-color: #f4f4f9;
-}
+body { padding: 0 0 36px;}
 
 button {
     cursor: pointer;
@@ -151,7 +168,7 @@ h1, h2, h3, h4 {
 .page-intro {
     max-width: 900px;
     margin: 0 auto 20px;
-    color: #555;
+    color: var(--color-minor);
     line-height: 1.5;
     text-align: center;
 }
@@ -173,10 +190,10 @@ h1, h2, h3, h4 {
     width: 100%;
     min-height: 42px;
     padding: 9px 12px;
-    border: 1px solid #c9cbd4;
-    border-radius: var(--default-border-radius);
-    background: #ffffff;
-    color: #222;
+    border: var(--border-primary);
+    border-radius: var(--border-radius-primary);
+    background: var(--background-surface);
+    color: var(--color-primary);
     font: inherit;
 }
 
@@ -187,7 +204,7 @@ h1, h2, h3, h4 {
 
 #searchResultCount {
     margin: 8px 0 0;
-    color: #626575;
+    color: var(--color-minor);
     font-size: 13px;
 }
 /*
@@ -214,12 +231,12 @@ h1, h2, h3, h4 {
 
     white-space: nowrap;
 
-    background-color: var(--cell-bg);
+    background-color: var(--background-surface);
 
-    border: var(--cell-border);
-    border-radius: var(--default-border-radius);
+    border: var(--border-primary);
+    border-radius: var(--border-radius-primary);
 
-    color: #222;
+    color: var(--color-minor);
     font: inherit;
 }
 

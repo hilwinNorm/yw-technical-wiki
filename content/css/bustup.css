@@ -16,9 +16,9 @@
     padding: 15px;
 	
     border: var(--card-border);
-    border-radius: 8px;
+    border-radius: var(--border-radius-primary);
 	
-    background: #ffffff;
+    background: var(--background-surface);
     text-align: center;
 }
 
@@ -30,7 +30,7 @@
 }
 
 .bustup-info {
-    color: #333;
+    color: var(--color-minor);
     font-size: 14px;
     line-height: 1.4;
     white-space: pre-line;

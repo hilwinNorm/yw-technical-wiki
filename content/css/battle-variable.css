@@ -2,8 +2,8 @@
 #battleVariablesContainer {
     width: 100%;
     overflow-x: auto;
-    border-top: 1px solid #dedfe6;
-    background: #ffffff;
+    border-top: var(--border-primary);
+    background: var(--background-surface);
 }
 
 .battle-variable-header,
@@ -18,16 +18,16 @@
 
 .battle-variable-header {
     min-height: 52px;
-    border-bottom: 1px solid #d8d9df;
-    color: #262833;
+    border-bottom: var(--border-primary);
+    color: var(--color-minor);
     font-size: 0.98rem;
     font-weight: 700;
 }
 
 .battle-variable-card {
     min-height: 58px;
-    border-bottom: 1px solid #dedfe6;
-    background: #ffffff;
+    border-bottom: var(--border-primary);
+    background: var(--background-surface);
 }
 
 .battle-variable-card:last-child { border-bottom: 0; }
@@ -44,9 +44,9 @@
     display: inline-block;
     max-width: 100%;
     padding: 3px 7px;
-    border-radius: 5px;
-    background: #f0f1f5;
-    color: #252733;
+    border-radius: var(--border-radius-primary);
+    background: var(--background-surface);
+    color: var(--color-minor);
     font-size: 0.96rem;
 }
 
@@ -61,7 +61,7 @@
 
 .variable-explanation p {
     margin: 0;
-    color: #3c3e48;
+    color: var(--color-minor);
     font-size: 0.94rem;
     line-height: 1.45;
     overflow-wrap: anywhere;
